@@ -57,4 +57,20 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
           Para leer JSON del archivo, tenemos que usar la org.json.simple.parser.JSONParserclase. El parse método 
           JSONParser devuelve JSONObject. Entonces podemos recuperar valores pasando nombres clave.
 ***
+
 ## Métodos utilizados en el código realizado en ****JAVA****
+***
+#### Método Principal
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/estructura%20json.JPG)
+
+***
+
+***
+#### Método de primer Filtro
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/caratula.JPG)
+***
+
+***
+#### Método de Segunda Verificación
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/caratula.JPG)
+***
