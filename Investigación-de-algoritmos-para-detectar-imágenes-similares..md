@@ -108,5 +108,10 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 ###### ("& 0xff"), enmascara efectivamente la variable por lo que deja solo el valor en los últimos 8 bits e ignora el resto de los bits.
 ***
 ***
-
 ***
+
+# **Resultados**
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/salida.JPG)
+- Mostramos en consola como fueron los resultados de la ejecución del programa desarrollado en Java.
+- En el cual nos presenta el porcentaje de diferencia que existen entre 2 imagenes comparadas, las cuales las obtenemos en los métodos explicados anteriromente.
+- Y también presentamos las url respectivas de cada imágen, que tiene un cuadro de similitud alta.
