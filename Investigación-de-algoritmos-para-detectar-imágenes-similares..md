@@ -62,15 +62,19 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 ***
 #### Método Principal
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/estructura%20json.JPG)
-
+- Lectura del Json y lo colocamos en un dato tipo objeto.
+- Con JSONObject obtenemos el objeto que se encuentra dentro del archivo Json.
+- Utilizamos JSONArray para obtener el array de elementos que se encuentran dentro del JSONObject anterior.
+- En una variable ArrayList guardamos el resultado del primero método utilizado que es para obtener un listado de los indices de las imágenes candidatas a ser similares.
+- Utilizamos el segundo método de verificaciónen cual obtenemos los resultados fianles.
 ***
 
 ***
 #### Método de primer Filtro
-![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/caratula.JPG)
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/primera.JPG)
 ***
 
 ***
 #### Método de Segunda Verificación
-![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/caratula.JPG)
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/segunda.JPG)
 ***
