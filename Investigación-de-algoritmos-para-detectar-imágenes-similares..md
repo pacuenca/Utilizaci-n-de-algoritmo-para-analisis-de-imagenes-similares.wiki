@@ -92,8 +92,8 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 - Esta librería nos permite obtener el tamaño de las imágenes, para realizar una primera comparación que debn cumplir para psar alotro paso.
 - Transformamos en matrices a las imágenes para poderlas recorrer con un ciclo repetitivo, y así poder obtener los RGB de los pixeles de la imágen.
 - Enviamos estos RGB obtenidos al siguiente método llamado pixelDiff.
-***
-***
+
+
   * ****Método llamado pixelDiff****
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/metodo2_2.JPG)
 - Recibe como parametros los RGB.
