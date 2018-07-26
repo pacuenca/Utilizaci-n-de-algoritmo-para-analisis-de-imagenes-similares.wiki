@@ -99,10 +99,14 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/metodo2_2.JPG)
 - Recibe como parametros los RGB.
 - Realizamos los calculos necesarios para obtene rel resultado final.
-
+***
 ##### Ejemplo:
 `int rx = (rgbx >> 16) & 0xff;`
 
+###### ("rgbx >> 16"), estamos cambiando la variable "rgbx" a la derecha por "#derecha 16" bits.
+###### ("0xff"), es el número hexadecimal FF que tiene un valor entero de 255 . Y la representación binaria de FF es 00000000000000000000000011111111 (en el entero de 32 bits).
+###### ("& 0xff"), enmascara efectivamente la variable por lo que deja solo el valor en los últimos 8 bits e ignora el resto de los bits.
+***
 ***
 
 ***
