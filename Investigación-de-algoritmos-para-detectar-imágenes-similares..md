@@ -53,7 +53,8 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
           objeto que obtenemos de un archivo en formato Json.
 ***
 ***
-  >- ###### `import org.json.simple.parser.*;`
-          Esta librerìa nos sirve parajhjks
+  >- ###### `import org.json.simple.parser;*;`
+          Para leer JSON del archivo, tenemos que usar la org.json.simple.parser.JSONParserclase. El parse método 
+          JSONParser devuelve JSONObject. Entonces podemos recuperar valores pasando nombres clave.
 ***
 
