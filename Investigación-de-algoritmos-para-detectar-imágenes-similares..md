@@ -72,9 +72,20 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 ***
 #### Método de primer Filtro
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/primera.JPG)
+- Cree un método que recibe como parametro el JSONArray.
+- Realizamos el recorrido del JSONArray.
+- Comparamos los tamaños de los elementos de cada uno de los JSONArray, para obtener un ArrayList de los indices de los posibles candidatos.
+- Este método nos retorna dicho ArrayList de indices.
 ***
 
 ***
 #### Método de Segunda Verificación
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/segunda.JPG)
+- Este método recibe como parametros un JSONArray y un ArrayList.
+- Recorremos el ArrayList, para poder obtener la ubicación del JSONObject en el JSONArray, con los indices que estan almacenados en el ArrayList.
+- Cargamos en un BufferedImage a los urls de ls imágenes.
+- Utilizamos las imágenes con los métodos finales para encontrar el resultado.
+       #### - Método llamado getDifferencePercent
+
+
 ***
