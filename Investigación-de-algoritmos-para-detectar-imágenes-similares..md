@@ -90,7 +90,7 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 #### Método llamado getDifferencePercent
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/metodo2_1.JPG)
 - Recibe como parametros los BufferedImage obtenidos en el método anterior.
-- Esta librería nos permite obtener el tamaño de las imágenes, para realizar una primera comparación que debn cumplir para psar alotro paso.
+- Esta librería nos permite obtener el tamaño de las imágenes, para realizar una primera comparación que deben cumplir para pasar al otro paso.
 - Transformamos en matrices a las imágenes para poderlas recorrer con un ciclo repetitivo, y así poder obtener los RGB de los pixeles de la imágen.
 - Enviamos estos RGB obtenidos al siguiente método llamado pixelDiff.
 ***
@@ -98,7 +98,7 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 #### Método llamado pixelDiff
 ![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/metodo2_2.JPG)
 - Recibe como parametros los RGB.
-- Realizamos los calculos necesarios para obtene rel resultado final.
+- Realizamos los calculos necesarios para obtener el resultado final.
 ***
 ##### Ejemplo:
 `int rx = (rgbx >> 16) & 0xff;`
