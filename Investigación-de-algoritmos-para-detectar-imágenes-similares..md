@@ -57,4 +57,4 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
           Para leer JSON del archivo, tenemos que usar la org.json.simple.parser.JSONParserclase. El parse método 
           JSONParser devuelve JSONObject. Entonces podemos recuperar valores pasando nombres clave.
 ***
-
+## Métodos utilizados en el código realizado en ****JAVA****
