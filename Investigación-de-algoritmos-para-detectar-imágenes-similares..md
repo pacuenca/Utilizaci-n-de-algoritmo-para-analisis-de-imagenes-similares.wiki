@@ -41,11 +41,19 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 ***
 ***
   >- ###### `import java.util.Objects;`
-          Esta librerìa nos sirve parajhjks
+          Esta librería utilitaria compuesta en su totalidad de métodos estáticos que aunque lucen bastante simples,
+          si que resultan de ayuda ahorrándonos algo de trabajo (tedioso), entre estos encontramos algunos para realizar
+          comparaciones así como para el calculo del hash de un objeto, o también para evitar asignar null a objetos.
+***
 ***
   >- ###### `import org.json.simple.JSONArray;`
-          Esta librerìa nos sirve parajhjks
   >- ###### `import org.json.simple.JSONObject;`
-          Esta librerìa nos sirve parajhjks
+          Es una sencilla librería para trabajar JSON con Java. El JSONArray nos permite crear un array a partir de un 
+          objeto que obtenemos de un archivo en formato Json, y JSONObject nos permite crear un array a partir de un 
+          objeto que obtenemos de un archivo en formato Json.
+***
+***
   >- ###### `import org.json.simple.parser.*;`
           Esta librerìa nos sirve parajhjks
+***
+
