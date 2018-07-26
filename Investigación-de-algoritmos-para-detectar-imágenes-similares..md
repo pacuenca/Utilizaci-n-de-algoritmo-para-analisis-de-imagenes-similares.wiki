@@ -85,7 +85,14 @@ Es un proyecto el cual consiste en analizar imágenes y detectar cuales son simi
 - Recorremos el ArrayList, para poder obtener la ubicación del JSONObject en el JSONArray, con los indices que estan almacenados en el ArrayList.
 - Cargamos en un BufferedImage a los urls de ls imágenes.
 - Utilizamos las imágenes con los métodos finales para encontrar el resultado.
-       #### - Método llamado getDifferencePercent
+***
+  * ****Método llamado getDifferencePercent****
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/metodo2_1.JPG)
 
+***
+***
+  * ****Método llamado pixelDiff****
+![](https://github.com/pacuenca/Utilizaci-n-de-algoritmo-para-analisis-de-imagenes-similares/blob/master/img/metodo2_2.JPG)
+***
 
 ***
